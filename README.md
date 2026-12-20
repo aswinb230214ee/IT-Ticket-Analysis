@@ -28,7 +28,7 @@ Relay brings ticket intake, historical search, classification, diagnostic questi
 
 ## Demo and screenshots
 
-There is **no hosted public demo yet**. Follow [Run locally](#run-locally) to use the synthetic demo. Its in-memory tickets disappear when the backend restarts.
+**Live Demo:** [Try IT Ticket Analysis](https://it-ticket-analysis.pages.dev/). Follow [Run locally](#run-locally) to use the synthetic demo. Its in-memory tickets disappear when the backend restarts.
 
 | Ticket analysis and classification review | Knowledge search on mobile |
 | --- | --- |
